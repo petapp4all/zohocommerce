@@ -5,3 +5,5 @@ Key highlights of my work on Zoho Commerce:
 • Ecosystem & Payment Integrations: Engineered seamless data synchronization across the broader Zoho suite (Zoho CRM, Inventory, and Books) alongside secure payment and notification pipelines.
 • Performance & Security: Maintained strict data privacy compliance (encrypted data in transit, zero third-party data sharing) while delivering fast, timeline-filtered analytics dashboards for store owners.
 I’d welcome the chance to chat about how my experience building production-grade mobile e-commerce software can bring value to your team.
+
+You can check the app for scrutiny: https://play.google.com/store/apps/details?id=com.zoho.commerce
